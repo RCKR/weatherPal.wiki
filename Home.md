@@ -38,6 +38,7 @@ The ideas should be presented as a table with a short keyword for the idea and a
 |userHistory    | functionality/layout    | The search history of the user could be shown together with a profile picture and intro.         |
 |newPage        | functionality           | Another page showing recommended clothes to buy from Amazon depending on the weather?            |
 |dyncmicPicture | layout                  | A dynamic background picture that changes according to the weather. If it's rainy, make it rain! |
+|launch!        | functionality           | Buy a domain name and publish the website on a virtual environment. for example GCP or AWS?      |
 
 # Chapter 3: TODOs
 The Todo should be presented as an ordered list, combined with an issue-code for further discussions.
