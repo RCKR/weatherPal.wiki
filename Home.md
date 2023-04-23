@@ -34,6 +34,7 @@ The ideas should be presented as a table with a short keyword for the idea and a
 |---------------|-------------------------|--------------------------------------------------------------------------------------------------|
 |forecast       | functionality           | weather forecast of the near future and long term                                                |
 |chart          | functionality/layout    | A dynamic chart showing the forecast depending on what the user chooses, ex temperature.         |
+|mapp           | layout                  | Add a map to weatherPal that shows the location that was searched for.                           |
 |userLogin      | functionality           | homepage gets an option for user login                                                           |
 |userHistory    | functionality/layout    | The search history of the user could be shown together with a profile picture and intro.         |
 |newPage        | functionality           | Another page showing recommended clothes to buy from Amazon depending on the weather?            |
