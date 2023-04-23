@@ -43,6 +43,4 @@ The ideas should be presented as a table with a short keyword for the idea and a
 # Chapter 3: TODOs
 The Todo should be presented as an ordered list, combined with an issue-code for further discussions.
 ***
-1. Convert UNIX datetime to local datetime for the country that the user searched for. 
-2. Convert temperatures to understandable figures instead of just 265, what does that even mean?
-3. Create CSS file for the homePage: it looks rather dull right now. Maybe ask ChatGPT?
+1. Create CSS file for the homePage: it looks rather dull right now. Maybe ask ChatGPT?
