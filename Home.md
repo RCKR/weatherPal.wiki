@@ -17,10 +17,12 @@ There might be more chapters in the future but I think this is good for now to g
 # Chapter 1: Overview
 currently, the web page is split into 2 pages, *theHomePage* and the *weatherPal* page. 
 The homePage looks like this:
-![image](https://user-images.githubusercontent.com/56103726/233777283-84425eb7-d1a0-4003-9e21-71ace584fe42.png)
+![image](https://user-images.githubusercontent.com/56103726/235324330-8cd3157f-5262-4815-81a1-5eecfdd83bda.png)
+
 
 while the *weatherPal* page looks like this:
-![image](https://user-images.githubusercontent.com/56103726/233777332-570a335b-ee5c-492c-9dcb-ad62e80ce2f7.png)
+![image](https://user-images.githubusercontent.com/56103726/235324351-88e0edcf-2d21-4428-bfc2-93a5de79d258.png)
+
 
 The home page is for now just a simple header with a note encouraging the user to redirect to 'weatherPal. WeatherPal on the other hand
 is simple yet, much nicer looking than homePage. 'weatherPal also includes a lot more functionality. The user can search for any city on the planet and weather data for that city will be displayed together with a dynamic icon showing the corresponding weather at the same time.
